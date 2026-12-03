@@ -1,5 +1,17 @@
 # Changelog
 
+## Unreleased
+
+### Fixes and small changes
+
+- **`cross-spawn` pinned to 7.1 or later.** The MCP SDK still allows
+  `cross-spawn` 7.0.x, which has a critical advisory
+  ([GHSA-ghv9-86vm-4v8m](https://github.com/advisories/GHSA-ghv9-86vm-4v8m),
+  command injection when spawning batch files on Windows). A
+  `pnpm-workspace.yaml` override now resolves it to 7.1.2, so
+  `pnpm audit --audit-level high` passes again. Remove the override once the
+  SDK requires a patched version.
+
 ## 0.7.0
 
 ### Fixes and small changes
