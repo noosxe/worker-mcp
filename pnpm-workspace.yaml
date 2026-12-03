@@ -8,6 +8,7 @@ minimumReleaseAge: 1440
 # version. `pnpm audit --audit-level high` runs in CI.
 overrides:
   body-parser: ">=2.4.0 <3"
+  cross-spawn: ">=7.1.0 <8"
   fast-uri: ">=3.1.9 <4"
   hono: ">=4.13.16 <5"
   "@hono/node-server": ">=2.1.6 <3"
