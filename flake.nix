@@ -17,7 +17,7 @@
       eachSystem = f: nixpkgs.lib.genAttrs (import systems) (system: f system nixpkgs.legacyPackages.${system});
 
       version = "0.7.0";
-      pnpmHash = "sha256-c/gul2dBdVD5Jp8bhQoPOqIqNe8o8DagSVSts5Zhfaw=";
+      pnpmHash = "sha256-SvEuyRpbqf9JZUbLkIsGH29VEsGt3oSvINdyMs5ZJPk=";
 
       worker-mcp-for =
         pkgs:
