@@ -32,10 +32,7 @@ export class GateServices {
 	 * Throws a `ConfigError` when a classifier's token file is missing or not
 	 * private enough. Classifiers exist only in `auto` mode.
 	 */
-	constructor(
-		private readonly config: Config,
-		opts: GateServicesOptions = {},
-	) {
+	constructor(config: Config, opts: GateServicesOptions = {}) {
 		this.log = opts.log ?? ((m) => console.error(m));
 		const gate = config.gate;
 		this.cache = new DecisionCache(gate.cache);
